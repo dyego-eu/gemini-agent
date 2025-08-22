@@ -5,6 +5,13 @@ description = "Boot.dev Project aimed to learning how to use Agents in Python"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "click>=8.2.1",
     "google-genai==1.12.1",
     "python-dotenv==1.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+    "pytest>=8.4.1",
 ]
