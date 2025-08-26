@@ -7,12 +7,19 @@ requires-python = ">=3.13"
 dependencies = [
     "click>=8.2.1",
     "google-genai==1.12.1",
+    "lorem-text>=3.0",
+    "omegaconf>=2.3.0",
     "python-dotenv==1.1.0",
 ]
 
 [dependency-groups]
 dev = [
     "black>=25.1.0",
+    "flake8-pyproject>=1.2.3",
     "ipython>=9.4.0",
     "pytest>=8.4.1",
+    "python-lsp-server[flake8]>=1.13.0",
 ]
+
+[tool.flake8]
+max-line-length = 88
